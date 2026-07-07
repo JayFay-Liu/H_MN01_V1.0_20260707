@@ -1,0 +1,561 @@
+Dependencies for Project 'LX8201_APPS', Target 'LX8201_APP': (DO NOT MODIFY !)
+F (..\Device\SRC\system_py32f002b.c)(0x67E0FECC)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\system_py32f002b.o --omf_browse .\objects\system_py32f002b.crf --depend .\objects\system_py32f002b.d)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+F (..\Device\SRC\py32f002b_it.c)(0x66B6DA76)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_it.o --omf_browse .\objects\py32f002b_it.crf --depend .\objects\py32f002b_it.d)
+I (..\Device\SRC\main.h)(0x636B96E8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_it.h)(0x6641BB8E)
+F (..\Device\SRC\startup_py32f002bxx.s)(0x6641BB8E)(--cpu Cortex-M0+ -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 525" --pd "__CC_ARM SETA 1"--list .\listings\startup_py32f002bxx.lst --xref -o .\objects\startup_py32f002bxx.o --depend .\objects\startup_py32f002bxx.d)
+F (.\main.c)(0x6A2F5202)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (.\user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (.\user\user_gpio.h)(0x6A2A58BA)
+I (.\user\user_work.h)(0x6A2F4D20)
+I (.\user\user_adc.h)(0x6A2A736A)
+I (.\user\user_power.h)(0x69EEC5D8)
+I (.\user\user_uart.h)(0x69FAF5BC)
+I (.\user\my_printf.h)(0x69CB4190)
+I (.\user\user_drive.h)(0x6A2A1E6C)
+F (.\user\user_gpio.c)(0x6A2A5B25)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_gpio.o --omf_browse .\objects\user_gpio.crf --depend .\objects\user_gpio.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\user_adc.c)(0x6A2A7330)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_adc.o --omf_browse .\objects\user_adc.crf --depend .\objects\user_adc.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\user_work.c)(0x6A2A1E79)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_work.o --omf_browse .\objects\user_work.crf --depend .\objects\user_work.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\user_power.c)(0x6A2A5934)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_power.o --omf_browse .\objects\user_power.crf --depend .\objects\user_power.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\my_printf.c)(0x69C9E246)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\my_printf.o --omf_browse .\objects\my_printf.crf --depend .\objects\my_printf.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\user_uart.c)(0x6A0574EC)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_uart.o --omf_browse .\objects\user_uart.crf --depend .\objects\user_uart.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\user\LX8201S.lib)(0x6A05898E)()
+F (.\user\lx8201_libs.h)(0x6A44DDEB)()
+F (.\user\config.h)(0x6A2A5BEB)()
+F (.\user\user_drive.c)(0x6A2F51E8)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\user_drive.o --omf_browse .\objects\user_drive.crf --depend .\objects\user_drive.d)
+I (user\config.h)(0x6A2A5BEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (user\lx8201_libs.h)(0x6A44DDEB)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+I (user\user_gpio.h)(0x6A2A58BA)
+I (user\user_work.h)(0x6A2F4D20)
+I (user\user_adc.h)(0x6A2A736A)
+I (user\user_power.h)(0x69EEC5D8)
+I (user\user_uart.h)(0x69FAF5BC)
+I (user\my_printf.h)(0x69CB4190)
+I (user\user_drive.h)(0x6A2A1E6C)
+F (.\readme.txt)(0x6A027FE6)()
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_adc.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_adc.o --omf_browse .\objects\py32f002b_ll_adc.crf --depend .\objects\py32f002b_ll_adc.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_adc.h)(0x6668F6DC)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_exti.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_exti.o --omf_browse .\objects\py32f002b_ll_exti.crf --depend .\objects\py32f002b_ll_exti.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_exti.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_gpio.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_gpio.o --omf_browse .\objects\py32f002b_ll_gpio.crf --depend .\objects\py32f002b_ll_gpio.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_gpio.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_pwr.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_pwr.o --omf_browse .\objects\py32f002b_ll_pwr.crf --depend .\objects\py32f002b_ll_pwr.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_pwr.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_rcc.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_rcc.o --omf_browse .\objects\py32f002b_ll_rcc.crf --depend .\objects\py32f002b_ll_rcc.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_tim.c)(0x67E3A3EE)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_tim.o --omf_browse .\objects\py32f002b_ll_tim.crf --depend .\objects\py32f002b_ll_tim.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_tim.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_usart.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_usart.o --omf_browse .\objects\py32f002b_ll_usart.crf --depend .\objects\py32f002b_ll_usart.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_usart.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_utils.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_utils.o --omf_browse .\objects\py32f002b_ll_utils.crf --depend .\objects\py32f002b_ll_utils.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_utils.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_system.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_hal_flash.c)(0x69E5EB38)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_hal_flash.o --omf_browse .\objects\py32f002b_hal_flash.crf --depend .\objects\py32f002b_hal_flash.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_hal.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_hal.o --omf_browse .\objects\py32f002b_hal.crf --depend .\objects\py32f002b_hal.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_hal_cortex.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_hal_cortex.o --omf_browse .\objects\py32f002b_hal_cortex.crf --depend .\objects\py32f002b_hal_cortex.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f0xx_hal.h)(0x6641BB88)
+I (..\Device\SRC\py32f002b_hal_conf.h)(0x6641BBA8)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_def.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_rcc_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_gpio_ex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_cortex.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_flash.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_pwr.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_hal_uart.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_lptim.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_lptim.o --omf_browse .\objects\py32f002b_ll_lptim.crf --depend .\objects\py32f002b_ll_lptim.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_lptim.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_spi.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_spi.o --omf_browse .\objects\py32f002b_ll_spi.crf --depend .\objects\py32f002b_ll_spi.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_spi.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
+F (..\Device\PY32F002B_HAL_Driver\Src\py32f002b_ll_i2c.c)(0x6641BB88)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\user -I ..\Device\CMSIS\Include -I ..\Device\PY32F002B_HAL_Driver\Inc -I ..\Device\CMSIS\Device\PY32F0xx\Include -I ..\Device\SRC-I.\RTE\_LX8201_APP-IC:\Keil_v5\ARM\PACK\Puya\PY32F0xx_DFP\1.2.15\Drivers\CMSIS\Device\PY32F0xx\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="525" -DPY32F002Bx5 -DUSE_FULL_LL_DRIVER -DSWD_DELAY-o .\objects\py32f002b_ll_i2c.o --omf_browse .\objects\py32f002b_ll_i2c.crf --depend .\objects\py32f002b_ll_i2c.d)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_i2c.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f0xx.h)(0x6641BB8C)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\py32f002bx5.h)(0x6668F5DE)
+I (..\Device\CMSIS\Include\core_cm0plus.h)(0x68C1885C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\Device\CMSIS\Include\core_cmInstr.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\cmsis_armcc.h)(0x6641BB88)
+I (..\Device\CMSIS\Include\core_cmFunc.h)(0x6641BB88)
+I (..\Device\CMSIS\Device\PY32F0xx\Include\system_py32f0xx.h)(0x6641BB8C)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_bus.h)(0x6641BB88)
+I (..\Device\PY32F002B_HAL_Driver\Inc\py32f002b_ll_rcc.h)(0x6641BB88)
